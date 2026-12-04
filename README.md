@@ -33,7 +33,7 @@ The implementation intentionally throws until the first mapping PR lands.
 ```typescript
 import { createSupermemory } from "memsdk-worlds"
 
-// worldsClient is a client for the Worlds data plane (see @worlds/client).
+// worldsClient is a client for the Worlds data plane (see @wazootech/worlds-client).
 // The stub throws until the first mapping PR lands.
 const memory = createSupermemory({
   worldsClient,
