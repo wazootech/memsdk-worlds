@@ -21,8 +21,7 @@ and governed write policy internally.
 ## Initial scope
 
 - Establish the adapter package boundary.
-- Depend on the review branch for `memsdk` while the core contract is not yet merged or
-  published.
+- Depend on the published `@wazootech/memsdk` package from npm.
 - Define the Worlds factory options (exported factory name settled: `createSupermemory`;
   options: `worldsClient`, `defaultWorldId`).
 
