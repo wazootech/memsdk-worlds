@@ -28,7 +28,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json"
   },
   "dependencies": {
-    "memsdk": "github:wazootech/memsdk#main"
+    "@wazootech/memsdk": "^0.1.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",

@@ -1,4 +1,4 @@
-import type { SupermemoryInterface } from "memsdk"
+import type { SupermemoryInterface } from "@wazootech/memsdk"
 
 export interface WorldsMemoryClientOptions {
   worldsClient: unknown
