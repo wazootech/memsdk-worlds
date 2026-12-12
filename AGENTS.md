@@ -18,10 +18,10 @@ Family-wide rules live in the
 this repo's specifics:
 
 - Before pushing, run `npm run format:check`, `npm run lint`, `npm run typecheck`,
-  `npm run build`, and `npm test`; CI runs the same checks. Lint uses
-  `--max-warnings 0`.
-- `@typescript-eslint/no-explicit-any` is an error through the typescript-eslint
-  recommended config; use real types or `unknown`.
+  `npm run build`, and `npm test`; CI runs the same checks. Lint is Oxlint
+  (`.oxlintrc.json`) with `--deny-warnings`.
+- `typescript/no-explicit-any` is an error in `.oxlintrc.json`; use real types or
+  `unknown`.
 - Workflow actions are pinned to full commit SHAs with a version comment; Node comes
   from `.node-version`; installs are frozen (`npm ci`).
 - `secret-scan.yml` runs gitleaks on every pull request and push to `main`.
